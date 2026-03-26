@@ -1,0 +1,57 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "d:\\esp32_5_5\\v5.5.3\\esp-idf",
+  "idf.pythonInstallPath": "d:\\esp32_5_5\\mytools\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.portWin": "COM8",
+  "idf.toolsPathWin": "d:\\esp32_5_5\\mytools",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "d:\\esp32_5_5\\mytools\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=d:\\研二下\\IBI-sdnn\\build"
+  ],
+  "files.associations": {
+    "freertos.h": "c",
+    "array": "c",
+    "atomic": "c",
+    "bit": "c",
+    "charconv": "c",
+    "chrono": "c",
+    "complex": "c",
+    "list": "c",
+    "string": "c",
+    "unordered_map": "c",
+    "vector": "c",
+    "algorithm": "c",
+    "functional": "c",
+    "memory": "c",
+    "memory_resource": "c",
+    "optional": "c",
+    "random": "c",
+    "ratio": "c",
+    "system_error": "c",
+    "tuple": "c",
+    "type_traits": "c",
+    "cmath": "c",
+    "format": "c",
+    "fstream": "c",
+    "future": "c",
+    "numeric": "c",
+    "span": "c",
+    "sstream": "c",
+    "streambuf": "c",
+    "thread": "c",
+    "regex": "c",
+    "utility": "c",
+    "variant": "c",
+    "*.inc": "c"
+  },
+  "idf.flashType": "UART",
+  "idf.currentSetup": "d:\\esp32_5_5\\v5.5.3\\esp-idf"
+}
